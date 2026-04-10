@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "V2 - AgriVolt Dynamics",
+  "description": "Precision Agriculture & Renewable Energy Management Suite"
+}
