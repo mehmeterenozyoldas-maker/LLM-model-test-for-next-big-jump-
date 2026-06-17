@@ -4,5 +4,6 @@
     "microphone"
   ],
   "name": "V2 - AgriVolt Dynamics",
-  "description": "Precision Agriculture & Renewable Energy Management Suite"
+  "description": "Precision Agriculture & Renewable Energy Management Suite",
+  "majorCapabilities": []
 }
